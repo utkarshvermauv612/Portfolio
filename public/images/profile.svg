@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="800" height="1000" viewBox="0 0 800 1000" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#12141A"/>
+      <stop offset="50%" stop-color="#0B0C10"/>
+      <stop offset="100%" stop-color="#191C24"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF7138"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF7138" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <circle cx="400" cy="380" r="280" fill="url(#glow)"/>
+  <circle cx="400" cy="340" r="140" fill="#191C24" stroke="url(#accent)" stroke-width="3"/>
+  <path d="M400 240 C430 240 450 260 450 290 C450 330 400 370 400 370 C400 370 350 330 350 290 C350 260 370 240 400 240 Z" fill="url(#accent)" opacity="0.8"/>
+  <text x="400" y="350" font-family="Space Grotesk, sans-serif" font-size="64" font-weight="700" fill="#F5F5F5" text-anchor="middle">UV</text>
+  <path d="M220 700 C220 540 300 480 400 480 C500 480 580 540 580 700 L580 820 L220 820 Z" fill="#191C24" stroke="#2D313E" stroke-width="2"/>
+  <rect x="260" y="860" width="280" height="4" fill="url(#accent)" rx="2"/>
+  <text x="400" y="910" font-family="Space Grotesk, sans-serif" font-size="28" font-weight="600" fill="#F5F5F5" text-anchor="middle">UTKARSH VERMA</text>
+  <text x="400" y="945" font-family="Inter, sans-serif" font-size="16" fill="#A1A1AA" text-anchor="middle">Frontend Developer &amp; UI/UX Designer</text>
+</svg>
