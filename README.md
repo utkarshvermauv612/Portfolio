@@ -4,11 +4,7 @@ A personal portfolio showcasing my work as a frontend developer and UI/UX design
 
 ## Preview
 
-| Home | Skills |
-| --- | --- |
-| ![Portfolio home page](./docs/screenshots/home.png) | ![Portfolio skills section](./docs/screenshots/skills.png) |
-
-![Portfolio services section](./docs/screenshots/services.png)
+![Portfolio loading preview](./docs/screenshots/loading-preview.png)
 
 ## Built with
 

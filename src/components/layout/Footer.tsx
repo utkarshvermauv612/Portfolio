@@ -28,7 +28,7 @@ export function Footer() {
 
   return (
     <footer className="relative bg-[#0B0C10] border-t border-[#2A2E3B] pt-16 pb-10">
-      <div className="max-w-5xl mx-auto px-6">
+      <div className="max-w-7xl mx-auto px-6">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-12">
           {/* BRAND */}
           <div className="md:col-span-1">
@@ -37,7 +37,7 @@ export function Footer() {
                 UV
               </span>
               <span className="font-display font-bold tracking-tight text-white text-sm">
-                UTKARSH<span className="text-[#FF7138]">.</span>
+                UUVI<span className="text-[#FF7138]">.</span>
               </span>
             </Link>
             <p className="text-[#A1A1AA] text-sm leading-relaxed mb-6 max-w-xs">
@@ -158,7 +158,7 @@ export function Footer() {
               <p className="text-[#A1A1AA] text-sm">{personalInfo.status}</p>
             </div>
             <div className="mt-8 w-full text-right">
-              <p className="text-[#6B6E78] text-xs mb-1 font-mono">© {currentYear} UTKARSH VERMA</p>
+              <p className="text-[#6B6E78] text-xs mb-1 font-mono">© {currentYear} UUVI</p>
               <p className="text-[#6B6E78] text-xs">Crafted with code & motion</p>
             </div>
           </div>

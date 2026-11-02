@@ -55,8 +55,8 @@ export function About() {
           >
             <div className="relative aspect-[4/5] rounded-2xl overflow-hidden bg-[#171A22] border border-[#2A2E3B]">
               <Image
-                src="/images/image2.jpg"
-                alt="Utkarsh Verma profile visual"
+                src="/images/profile.svg"
+                alt="Uuvi profile visual"
                 fill
                 className="object-cover object-center transition-transform duration-700 group-hover:scale-105"
                 priority
@@ -73,7 +73,7 @@ export function About() {
                     <p className="text-xs text-[#A1A1AA]">{personalInfo.title}</p>
                   </div>
                   <span className="px-2.5 py-1 rounded-full bg-[#FF7138]/20 border border-[#FF7138]/40 text-[#FF7138] text-[10px] font-mono">
-                    BARABANKI, IN
+                    INDIA
                   </span>
                 </div>
               </div>
