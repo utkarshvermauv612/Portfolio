@@ -1,7 +1,7 @@
 export const personalInfo = {
-  name: "Utkarsh Verma",
-  firstName: "Utkarsh",
-  lastName: "Verma",
+  name: "Uuvi",
+  firstName: "Uuvi",
+  lastName: " ",
   initials: "UV",
   title: "Frontend Developer & UI/UX Designer",
   shortRole: "Creative Frontend Engineer",
@@ -9,12 +9,12 @@ export const personalInfo = {
   introduction:
     "I am a fresher growing in web development, bringing ideas to life through clean code and thoughtful design.",
   bio: [
-    "Hi, I'm Utkarsh Verma, a passionate and creative UI/UX Designer and Frontend Developer based in Barabanki, Uttar Pradesh, India.",
+    "Hi, I'm Uuvi, a passionate and creative UI/UX Designer and Frontend Developer based in Barabanki, Uttar Pradesh, India.",
     "I'm currently a B.Tech Information Technology student, where I've developed a deep interest in designing intuitive and visually appealing user interfaces that bring ideas to life on the web.",
     "I'm focused on modern web design, responsive layouts, and interactive user experiences that blend visual aesthetics with reliable frontend engineering.",
     "Right now, I am refining my craft across modern React frameworks, interactive GSAP animations, spatial design tools like Figma, and full-stack API integration.",
   ],
-  location: "Barabanki, Uttar Pradesh, India",
+  location: "India",
   education: {
     degree: "B.Tech in Information Technology",
     status: "Currently Pursuing",
@@ -23,17 +23,17 @@ export const personalInfo = {
   status: "Available for Freelance & Entry-Level Roles",
   availability: "Immediate",
   contact: {
-    email: "utkarsh.ankuruv6125@gmail.com",
-    phone: "+91 9264901694",
-    phoneFormatted: "+91 9264901694",
-    location: "Barabanki, Uttar Pradesh, India",
+    email: "uuvi002@gmail.com",
+    phone: "+91 9299999999",
+    phoneFormatted: "+91 9299999999",
+    location: "India",
   },
   social: {
-    github: "https://github.com/utkarshvermauv612",
-    githubProjects: "https://github.com/utkarshankuruv6125-glitch",
-    linkedin: "https://www.linkedin.com/in/utkarsh-verma-242230382/",
-    whatsapp: "https://wa.me/9264901694",
-    resume: "https://drive.google.com/drive/u/0/folders/1XKZQFHaDMex1sFE_Y-k7TE6nItLg_TD_",
+    github: "https://github.com/uuvi",
+    githubProjects: "https://github.com/uuvi",
+    linkedin: "https://www.linkedin.com/in/uuvi",
+    whatsapp: "https://wa.me/9299999999",
+    resume: "https://drive.google.com/drive/folders/1xB7NzrHbs7aRdN17EWvCW-fWiRo21WIn?usp=sharing",
   },
   theme: {
     bg: "#0B0C10",

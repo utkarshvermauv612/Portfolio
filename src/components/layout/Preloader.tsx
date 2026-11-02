@@ -37,7 +37,7 @@ export function Preloader() {
               transition={{ duration: 0.8, ease: [0.76, 0, 0.24, 1] }}
               className="text-display text-4xl sm:text-5xl font-bold text-white tracking-tighter"
             >
-              UTKARSH<span className="text-[#FF7138]">.</span>
+              UUVI<span className="text-[#FF7138]">.</span>
             </motion.h1>
           </div>
 
