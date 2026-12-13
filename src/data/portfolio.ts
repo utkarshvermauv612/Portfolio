@@ -33,7 +33,7 @@ export const personalInfo = {
     githubProjects: "https://github.com/uuvi",
     linkedin: "https://www.linkedin.com/in/uuvi",
     whatsapp: "https://wa.me/9299999999",
-    resume: "https://drive.google.com/drive/folders/1xB7NzrHbs7aRdN17EWvCW-fWiRo21WIn?usp=sharing",
+    resume: "https://drive.google.com/file/d/1ETgo-K8uMHtHa9yhvJSwLjwdDaOH7fE6/view?usp=sharing",
   },
   theme: {
     bg: "#0B0C10",
